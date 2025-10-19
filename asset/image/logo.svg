@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo SVG pour Meubles & Co - pictogramme table + wordmark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Meubles & Co</title>
+  <desc id="logoDesc">Icône d'une table stylisée au-dessus du nom Meubles & Co en orange.</desc>
+  <defs>
+    <linearGradient id="lg" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff8a4d" />
+      <stop offset="1" stop-color="#ff6b2a" />
+    </linearGradient>
+  </defs>
+  <!-- table pictogram -->
+  <g fill="url(#lg)">
+    <rect x="40" y="8" width="240" height="28" rx="8" />
+    <rect x="70" y="44" width="20" height="56" rx="8" transform="rotate(-8 80 72)" />
+    <rect x="230" y="44" width="20" height="56" rx="8" transform="rotate(8 240 72)" />
+  </g>
+  <!-- wordmark -->
+  <g transform="translate(0,96)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, Noto Sans, sans-serif" font-weight="700">
+    <text x="50" y="0" font-size="32" fill="#ff7a40">Meubles</text>
+    <text x="202" y="0" font-size="32" fill="#ff7a40">&amp; Co</text>
+  </g>
+</svg>

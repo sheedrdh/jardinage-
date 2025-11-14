@@ -1,0 +1,1 @@
+Projet « Immobilier » réalisé en équipe sur deux jours dans un cadre scolaire. L’objectif était de répondre à la demande d’un client en concevant un site web de magasin d’immobilier incluant un favicon, une galerie de photos de meubles ainsi que les mentions légales.﻿
